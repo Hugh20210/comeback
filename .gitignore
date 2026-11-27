@@ -1,0 +1,27 @@
+# 敏感文件
+*.jks
+*.keystore
+android/keystore.properties
+release/*.jks
+release/*.aab
+
+# 依赖与构建
+node_modules/
+dist/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+ios/App/Pods/
+ios/App/DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# 系统
+.DS_Store
+*.log
+scripts/*.log
+*.qoder.site
+
+# 产物（通过公开链接分发）
+release/*.apk

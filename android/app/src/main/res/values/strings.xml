@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Comeback</string>
+    <string name="title_activity_main">Comeback</string>
+    <string name="package_name">com.hugh.comeback</string>
+    <string name="custom_url_scheme">com.hugh.comeback</string>
+</resources>

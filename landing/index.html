@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comeback — Never lose your streak again</title>
+<meta name="description" content="The habit tracker that forgives you. Miss a day, keep your streak. Built for people who keep starting over.">
+<style>
+:root{--amber:#F59E0B;--orange:#F97316;--pink:#EC4899;--ink:#2B2418;--muted:#7A7161}
+*{box-sizing:border-box}
+body{margin:0;background:#FDFBF7;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{padding:28px 0;border-bottom:1px solid #EDE7DC}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+.logo span{font-size:28px}
+.hero{padding:72px 0 56px;text-align:center}
+.badge{display:inline-block;background:#FEF3C7;color:#92400E;font-size:12px;font-weight:700;padding:6px 14px;border-radius:99px;margin-bottom:22px}
+h1{font-size:clamp(38px,7vw,62px);line-height:1.12;margin:0 0 20px;letter-spacing:-1.5px}
+h1 em{font-style:normal;background:linear-gradient(120deg,var(--amber),var(--pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sub{font-size:clamp(17px,2.5vw,21px);color:var(--muted);max-width:620px;margin:0 auto 32px}
+.cta{display:inline-block;background:linear-gradient(135deg,var(--amber),var(--orange));color:#fff;text-decoration:none;font-size:18px;font-weight:700;padding:17px 36px;border-radius:14px;box-shadow:0 10px 25px rgba(245,158,11,.35)}
+.cta:active{transform:scale(.98)}
+.price-note{color:var(--muted);font-size:13px;margin-top:14px}
+.section{padding:56px 0;border-top:1px solid #EDE7DC}
+.section h2{font-size:32px;margin:0 0 36px;text-align:center;letter-spacing:-.5px}
+.problem{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:720px;margin:0 auto}
+.box{background:#fff;border:1px solid #EDE7DC;border-radius:18px;padding:26px;box-shadow:0 4px 18px rgba(120,90,40,.05)}
+.box.old{border-color:#FECACA;background:#FEF2F2}
+.box.new{border-color:#A7F3D0;background:#F0FDF4}
+.box h3{margin:0 0 14px;font-size:18px}
+.box .stat{font-size:44px;font-weight:800;margin:10px 0}
+.box.old .stat{color:#DC2626}
+.box.new .stat{color:#059669}
+.box p{margin:6px 0;font-size:14px;color:var(--muted)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:820px;margin:0 auto}
+.feature{text-align:center;padding:20px}
+.feature .ico{font-size:40px;margin-bottom:12px}
+.feature h4{margin:0 0 8px;font-size:17px}
+.feature p{margin:0;font-size:14px;color:var(--muted)}
+.how{max-width:660px;margin:0 auto}
+.step{display:flex;gap:18px;align-items:flex-start;margin-bottom:26px}
+.step .num{flex:0 0 40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--orange));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.step h4{margin:0 0 4px;font-size:17px}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.pricing{max-width:480px;margin:0 auto;text-align:center;background:#fff;border:2px solid var(--amber);border-radius:22px;padding:36px;box-shadow:0 12px 40px rgba(245,158,11,.12)}
+.pricing .amount{font-size:52px;font-weight:800;margin:10px 0 4px}
+.pricing .unit{color:var(--muted);font-size:14px;margin-bottom:24px}
+.pricing ul{list-style:none;padding:0;margin:0 0 28px;text-align:left;font-size:15px}
+.pricing li{padding:8px 0;border-bottom:1px solid #F3EEE5}
+.pricing li:last-child{border:none}
+footer{padding:40px 20px;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid #EDE7DC}
+form{display:flex;gap:8px;max-width:420px;margin:24px auto 0}
+form input{flex:1;padding:13px;border:1px solid var(--border,#EDE7DC);border-radius:10px;font-size:14px;outline:none}
+form button{padding:13px 20px;background:var(--ink);color:#fff;border:none;border-radius:10px;font-weight:700;cursor:pointer}
+.msg{color:#059669;font-size:14px;margin-top:12px;min-height:20px}
+@media(max-width:640px){.problem,.features{grid-template-columns:1fr}.hero{padding:48px 0 40px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo"><span>🌱</span> Comeback</div>
+</header>
+
+<section class="hero">
+  <div class="badge">FOR PEOPLE WHO KEEP STARTING OVER</div>
+  <h1>Miss a day.<br><em>Keep your streak.</em></h1>
+  <p class="sub">Every habit app punishes you for being human. Miss one day, your streak hits zero, and you give up. Comeback is built differently: hit your target within the window and your streak survives.</p>
+  <a class="cta" href="#buy" id="topBuy">Get Comeback — $19.99</a>
+  <div class="price-note">One-time payment. No subscription. Ever.</div>
+</section>
+
+<section class="section">
+  <h2>The streak that breaks you</h2>
+  <div class="problem">
+    <div class="box old">
+      <h3>😰 Typical habit apps</h3>
+      <div class="stat">0 days</div>
+      <p>Miss one day → streak resets to zero</p>
+      <p>Feel like you failed → stop opening the app</p>
+      <p>Three weeks later → start over again</p>
+    </div>
+    <div class="box new">
+      <h3>🌱 Comeback</h3>
+      <div class="stat">7 days</div>
+      <p>Hit 4 of 7 days → streak keeps growing</p>
+      <p>Miss a day → gentle "welcome back", never a reset</p>
+      <p>Build momentum that actually survives real life</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Built for real humans</h2>
+  <div class="features">
+    <div class="feature"><div class="ico">🛡️</div><h4>Forgiving windows</h4><p>Set your own rule: complete 4 days within 7. Missing one day never zeroes you.</p></div>
+    <div class="feature"><div class="ico">💛</div><h4>No shame, ever</h4><p>Come back to a 90-second reset card, not a red "0" that makes you quit.</p></div>
+    <div class="feature"><div class="ico">🔒</div><h4>Private by default</h4><p>No account, no cloud, no ads. Your habits stay on your device.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>How it works</h2>
+  <div class="how">
+    <div class="step"><div class="num">1</div><div><h4>Pick a habit and a forgiving rule</h4><p>e.g. "Drink water — 4 days out of 7"</p></div></div>
+    <div class="step"><div class="num">2</div><div><h4>Check in whenever you actually do it</h4><p>One tap. No streaks to protect, no pressure to be perfect.</p></div></div>
+    <div class="step"><div class="num">3</div><div><h4>Miss a day? Just come back</h4><p>As long as you hit your target within the window, your streak grows.</p></div></div>
+  </div>
+</section>
+
+<section class="section" id="buy">
+  <div class="pricing">
+    <h2 style="margin-bottom:4px">Comeback Pro</h2>
+    <div class="amount">$19.99</div>
+    <div class="unit">one-time · no renewal · yours forever</div>
+    <ul>
+      <li>✅ Unlimited habits</li>
+      <li>✅ Custom forgiving windows</li>
+      <li>✅ Gentle reminders</li>
+      <li>✅ Export your data anytime</li>
+      <li>✅ All future updates included</li>
+    </ul>
+    <a class="cta" href="#" onclick="buyClick(event)" style="width:100%;display:block">Buy Now — $19.99</a>
+    <div class="msg" id="msg"></div>
+    <p style="font-size:12px;color:var(--muted);margin-top:16px">Demo page — we're measuring interest before launch. Clicking Buy does not charge you.</p>
+    <form onsubmit="subscribe(event)">
+      <input type="email" id="email" placeholder="you@email.com" required>
+      <button type="submit">Notify me</button>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 Comeback · Built for humans who slip up · <a href="#topBuy" style="color:inherit">Back to top</a></footer>
+</div>
+
+<script>
+let buys = 0;
+function buyClick(e) {
+  e.preventDefault();
+  buys++;
+  document.getElementById('msg').textContent = 'Thanks for your interest! (' + buys + ' click' + (buys>1?'s':'') + ')';
+  document.getElementById('buy').scrollIntoView({behavior:'smooth'});
+}
+function subscribe(e) {
+  e.preventDefault();
+  const email = document.getElementById('email').value;
+  document.getElementById('msg').textContent = 'Got it — we\'ll email ' + email + ' when Comeback launches.';
+  document.getElementById('email').value = '';
+}
+</script>
+</body>
+</html>
